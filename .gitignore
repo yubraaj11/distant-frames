@@ -12,3 +12,6 @@ wheels/
 # Frames
 *.jpg
 *.mp4
+
+# Docs build
+site/
