@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yubraaj11/distant-frames/main/docs/assets/logo-dark.svg">
-  <img src="https://raw.githubusercontent.com/yubraaj11/distant-frames/main/docs/assets/logo-light.svg" alt="distant-frames" width="420">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yubraaj11/distant-frames/main/docs/assets/banner-dark.svg">
+  <img src="https://raw.githubusercontent.com/yubraaj11/distant-frames/main/docs/assets/banner-light.svg" alt="distant-frames: Smart video frame extraction tool" width="100%">
 </picture>
 
 ![PyPI - Version](https://img.shields.io/pypi/v/distant-frames)
