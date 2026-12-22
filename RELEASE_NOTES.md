@@ -1,5 +1,15 @@
 # Release Notes
 
+## Version 0.4.2
+
+### Documentation
+
+- **Banner**: The README, the PyPI page and the documentation home page now open with the project banner, in light and dark variants, in place of the logo.
+
+No changes to extraction behaviour.
+
+---
+
 ## Version 0.4.1
 
 ### Documentation

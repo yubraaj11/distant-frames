@@ -4,7 +4,7 @@ hide:
   - navigation
 ---
 
-# ![distant-frames](assets/logo-light.svg#only-light){ width="420" } ![distant-frames](assets/logo-dark.svg#only-dark){ width="420" }
+# ![distant-frames](assets/banner-light.svg#only-light){ width="100%" } ![distant-frames](assets/banner-dark.svg#only-dark){ width="100%" }
 
 **distant-frames** extracts the visually distinct frames from a video. It samples one frame per second and keeps a frame only when it differs enough from the last frame it kept.
 
