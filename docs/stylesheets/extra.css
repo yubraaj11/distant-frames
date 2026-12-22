@@ -1,0 +1,17 @@
+/* Brand colours, taken from the logo SVGs. */
+:root,
+[data-md-color-scheme="default"],
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #1b1b1a;
+  --md-primary-fg-color--light: #1b1b1a;
+  --md-primary-fg-color--dark: #1b1b1a;
+  --md-accent-fg-color: #e0432b;
+}
+
+[data-md-color-scheme="default"] {
+  --md-typeset-a-color: #d03a23;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-typeset-a-color: #f0705c;
+}

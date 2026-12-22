@@ -1,5 +1,17 @@
 # Release Notes
 
+## Version 0.4.1
+
+### Documentation
+
+- **Documentation site**: Added a MkDocs site, published at <https://yubraaj11.github.io/distant-frames/>.
+- **Logo**: The README, the PyPI page and the documentation site now carry the project logo.
+- **README corrections**: The README said the tool seeks to each timestamp, which 0.4.0 stopped doing, and described a higher `--threshold` as "stricter" although it keeps more frames.
+
+No changes to extraction behaviour.
+
+---
+
 ## Version 0.4.0
 
 ### New Features
